@@ -72,4 +72,7 @@ Arduino IDE 2.0 설치
 ![image](https://github.com/user-attachments/assets/bcadb1fc-abf0-41cd-88de-e175984fa041)
 
 
+* IDE는 프로그래밍을 더 편하게, 빠르게, 효율적으로 할 수 있도록 도와주는 개발 도구입니다.
+어떤 IDE를 사용할지는 개발하려는 프로그램과 사용하는 언어에 따라 달라질 수 있습니다.😊
+
 
