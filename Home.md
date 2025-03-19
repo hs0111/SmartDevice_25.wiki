@@ -1,1 +1,1 @@
-Welcome to the 202410096 wiki!
+Welcome to the SmartDevice_25 wiki!
