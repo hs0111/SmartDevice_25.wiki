@@ -67,12 +67,16 @@ Arduino IDE 2.0 설치
 * 보드 및 포트를 선택해줍니다.(미리 ESP32장치를 컴퓨터에 연결해 놓아야 합니다.)
 
 ![image](https://github.com/user-attachments/assets/937e0a55-a80b-4bb5-85bf-e77c692aa1a0)
-* file - examples - Basics - Blink 순으로 눌러준 뒤 화살표 버튼을 눌러주면 esp32보드의 LED가 깜빡이는 것을 볼 수 있다.
+* file - examples - Basics - Blink 순으로 눌러준 뒤 화살표 버튼을 눌러주면 esp32보드의 LED가 깜빡이는 것을 볼 수 있습니다.
 
 ![image](https://github.com/user-attachments/assets/bcadb1fc-abf0-41cd-88de-e175984fa041)
 
 
-* IDE는 프로그래밍을 더 편하게, 빠르게, 효율적으로 할 수 있도록 도와주는 개발 도구입니다.
+**결론**
+
+***
+
+* IDE는 프로그래밍을 더 편하게 사용할 수 있도록 도와주는 개발 도구입니다.
 어떤 IDE를 사용할지는 개발하려는 프로그램과 사용하는 언어에 따라 달라질 수 있습니다.😊
 
 
