@@ -88,11 +88,11 @@ ESP32의 ADC는 두 가지 그룹 (ADC1, ADC2) 으로 나뉩니다.
 * 트랜지스터 스위치 제어 등
 
 **💡 핵심 개념**
->  디지털 출력은 HIGH(1) 또는 LOW(0) 두 가지 상태만 존재합니다.
+>  디지털 출력은 HIGH(1) 또는 LOW(0) 두 가지 상태만 존재함.
 
-> 외부 장치를 제어할 때, 핀을 OUTPUT으로 설정하고 digitalWrite() 함수를 사용합니다.
+> 외부 장치를 제어할 때, 핀을 OUTPUT으로 설정하고 digitalWrite() 함수를 사용함.
 
-> ESP32는 모든 GPIO 핀을 디지털 출력으로 사용할 수 있습니다 (입력 전용 핀 제외).
+> ESP32는 모든 GPIO 핀을 디지털 출력으로 사용할 수 있음 (입력 전용 핀 제외).
 
 
 ## 🔍ESP32 GPIO 실습
@@ -137,19 +137,19 @@ void loop() {
 ```
 
 `#define LED_PIN 4`:
-* LED 모듈의 신호 핀(S)이 연결된 ESP32의 GPIO 핀 번호를 정의함
+* LED 모듈의 신호 핀(S)이 연결된 ESP32의 GPIO 핀 번호를 정의함.
 
 `pinMode(LED_PIN, OUTPUT);`:
-* 설정된 핀을 출력 모드로 설정함
+* 설정된 핀을 출력 모드로 설정함.
 
 `digitalWrite(LED_PIN, HIGH);`:
-* GPIO4 핀에 3.3V 전압을 출력하여 LED를 킴
+* GPIO4 핀에 3.3V 전압을 출력하여 LED를 킴.
 
 `delay(1000);`:
 * 1초 동안 대기함 (1000 밀리초 = 1초)
 
 `digitalWrite(LED_PIN, LOW);`:
-* GPIO4 핀을 GND로 설정하여 LED를 끔
+* GPIO4 핀을 GND로 설정하여 LED를 끔.
 
 https://github.com/user-attachments/assets/0b7d9f5c-0b66-4397-9eff-30e63b3b8f9e
 
@@ -250,12 +250,12 @@ void loop() {
 * `BUTTON_PIN (GPIO33)` → 입력 모드 (`INPUT`)
 
 디지털 입력 (`digitalRead()`)
-* `digitalRead(BUTTON_PIN)` 함수를 사용하여 버튼의 상태를 읽음
-* 버튼이 눌리면 HIGH, 눌리지 않으면 LOW 값이 반환됨
+* `digitalRead(BUTTON_PIN)` 함수를 사용하여 버튼의 상태를 읽음.
+* 버튼이 눌리면 HIGH, 눌리지 않으면 LOW 값이 반환됨.
 
 디지털 출력 (`digitalWrite()`)
 * 버튼 상태가 HIGH일 때 LED를 켜고 (`digitalWrite(LED_PIN, HIGH);`),
-* 버튼 상태가 LOW일 때 LED를 끄게 됨 (`digitalWrite(LED_PIN, LOW);`).
+* 버튼 상태가 LOW일 때 LED를 끄게 됨. (`digitalWrite(LED_PIN, LOW);`).
 
 https://github.com/user-attachments/assets/19086df1-2030-494a-b47a-8deeab31bd9f
 
@@ -287,12 +287,12 @@ void loop() {
 핀 설정 (`pinMode()`):
 * `LED_PIN (GPIO4)` → 출력 모드 (`OUTPUT`)
 * `BUTTON_PIN (GPIO33)` → 입력 모드 (`INPUT_PULLUP`)
- * `INPUT_PULLUP` 설정으로 인해 내부 풀업 저항이 활성화 됨
- * 버튼이 눌리지 않으면 HIGH, 눌리면 LOW 상태가 됨
+ * `INPUT_PULLUP` 설정으로 인해 내부 풀업 저항이 활성화 됨.
+ * 버튼이 눌리지 않으면 HIGH, 눌리면 LOW 상태가 됨.
 
 디지털 입력 (`digitalRead()`)
-* `digitalRead(BUTTON_PIN)` 함수로 버튼의 상태를 읽음
-* 버튼이 눌리면 LOW, 눌리지 않으면 HIGH 값이 반환
+* `digitalRead(BUTTON_PIN)` 함수로 버튼의 상태를 읽음.
+* 버튼이 눌리면 LOW, 눌리지 않으면 HIGH 값이 반환.
 
 디지털 출력 (`digitalWrite()`)
 * 버튼이 눌렸을 때 (LOW): LED를 끄기 (`digitalWrite(LED_PIN, LOW);`)
@@ -334,4 +334,33 @@ ESP32와 같은 디지털 회로에서 입력 신호의 안정성을 보장하�
 `pinMode(BUTTON_PIN, INPUT_PULLUP);  // 버튼 핀을 풀업 입력으로 설정`
 버튼이 눌리지 않은 상태일 때 HIGH (1) 값이 유지됩니다.
 
+### 💡 정리:
+> 풀업 저항: 기본값은 HIGH 상태로 유지하고, 버튼을 눌렀을 때 LOW 로 변환.
+
+> 풀다운 저항: 기본값은 LOW 상태로 유지하고, 버튼을 눌렀을 때 HIGH 로 변환.
+
+> 플로팅 현상 방지: ESP32의 INPUT_PULLUP 옵션을 사용하여 풀업 저항을 설정하면 외부 저항 없이 안정적인 신호 입력이 가능.
+
+
+## 🔍옴의 법칙(Ohm's Law)
+***
+
+옴의 법칙(Ohm's Law) 은 전기 회로에서 전압(Voltage, V), 전류(Current, I), 저항(Resistance, R) 사이의 관계를 설명하는 기본적인 법칙입니다.
+
+### 📌 옴의 법칙 공식:
+* `V=I×R`
+
+### 📌각 변수의 의미:
+* V (전압, 볼트): 전자의 흐름을 밀어주는 힘.
+* I (전류, 암페어): 전자의 흐름.
+* R (저항, 옴): 전자의 흐름을 방해하는 요소.
+
+[ `I = \frac{V}{R} \quad \text{(전류 구하기)} ] [ R = \frac{V}{I} \quad \text{(저항 구하기)}` ]
+
+### 💡 정리:
+> 옴의 법칙은 전압, 전류, 저항 사이의 관계를 간단하게 표현함.
+
+> 이 공식을 변형하여 필요한 값을 쉽게 계산할 수 있음.
+
+> 전류를 측정할 수 없지만 전압과 저항을 알고 있다면 I = V / R 공식을 사용하여 계산할 수 있음.
 
