@@ -92,11 +92,25 @@ IoT, 금융 등 실시간 처리 | 정밀한 시계 일치 필요
 | **TSL2561 / BH1750**  | 디지털 출력, 고정밀                   | I2C         |
 | **APDS-9960**         | 조도 외 제스처 인식 지원              | I2C         |
 
-## 🔍 실습1_ Firebase를 활용한 ESP32 IoT
+# 🔍 실습1_ Firebase를 활용한 ESP32 IoT
 
 ***
 
 ### 1️⃣Firebase 프로젝트 설정
 
+1. https://console.firebase.google.com/ 접속
 
+2. 로그인 첫 화면에서 "프로젝트 만들기" 를 선택
+
+3. "빌드 > Realtime Database" 섹션으로 이동 후, "데이터베이스 만들기" 를 클릭
+
+4. 데이터베이스서버의위치를설정하고테스트모드로사용설정
+
+5. 데이터베이스의URL을확인하고 복사, Database의읽기, 쓰기 규칙을 설정
+
+6. Firebase 콘솔의 “빌드 → Authentication” 섹션으로이동하여시작하기를클릭
+
+7. 익명(Anonymous) 방식을선택하고사용설정On
+
+8. “프로젝트설정” 으로 이동 -> 탭에서 웹 API키를 확인하고 복사
 
