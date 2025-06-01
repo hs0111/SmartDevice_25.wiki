@@ -56,14 +56,16 @@ ESP32를 사용하여 NTP(Network Time Protocol) 서버에서 시간을 가져�
 
 ### 2️⃣ 회로연결
 
-![image](https://github.com/user-attachments/assets/ab184848-a460-4abb-b0a4-c17272ae86b3)
+<img src="https://github.com/user-attachments/assets/ab184848-a460-4abb-b0a4-c17272ae86b3" width="400">
+
 
 ### 3️⃣ 아두이노 IDE 라이브러리 설치
 
 * Adafruit_SSD1306: OLED 드라이버 라이브러리
 * Adafruit_GFX: 기본 그래픽 처리 라이브러리
 
-![image](https://github.com/user-attachments/assets/0a81ad26-3862-4ad2-b8be-4fc024925a71)
+<img src="https://github.com/user-attachments/assets/0a81ad26-3862-4ad2-b8be-4fc024925a71" width="400">
+
 
 ### 4️⃣ 코드 작성 ("Hello, World!" 출력 )
 ```cpp
@@ -111,6 +113,8 @@ void loop() {
 ```
 
 ### 5️⃣ 실습 결과
+
+<img src="https://github.com/user-attachments/assets/af0414a6-1e9b-4bf8-b347-a6d60513bce6" width="400">
 
 
 ***
@@ -231,4 +235,4 @@ void loop() {
 ```
 
 ### 2️⃣ 실습 결과
-
+<img src=" " width="400">
