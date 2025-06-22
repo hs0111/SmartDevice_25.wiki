@@ -81,6 +81,8 @@ Node-RED는 JavaScript 기반의 플로우(Flow)-기반 개발 도구로, 데이
 
 <img src="https://github.com/user-attachments/assets/3757f111-04dc-48c5-8e77-d286c05caf7f" width="600">
 
+ ### **실습 결과**
+
 <img src="https://github.com/user-attachments/assets/9450c7d0-08bb-46e2-8f37-e6614bf22c17" width="600">
 
 ## 5. 덧셈처리 function
